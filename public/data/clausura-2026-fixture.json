@@ -1,6 +1,6 @@
 {
     "championship_id": 3,
-    "generated_at": "2026-11-28T20:23:28-03:00",
+    "generated_at": "2026-11-29T20:48:09-03:00",
     "rounds": [
         {
             "id": 93,
@@ -11971,9 +11971,9 @@
                     "home_team_id": 23,
                     "away_team_id": 25,
                     "pitch": "ABH",
-                    "played": false,
-                    "goals_home": null,
-                    "goals_away": null,
+                    "played": true,
+                    "goals_home": 2,
+                    "goals_away": 1,
                     "has_shootouts": false,
                     "shootouts_home": null,
                     "shootouts_away": null
