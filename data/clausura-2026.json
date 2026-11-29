@@ -7,7 +7,7 @@
         "start_date": "2026-06-13",
         "end_date": "2026-12-06"
     },
-    "generated_at": "2026-11-28T20:23:28-03:00",
+    "generated_at": "2026-11-29T20:48:08-03:00",
     "fixture_file": "clausura-2026-fixture.json",
     "teams": {
         "1": {
@@ -4744,10 +4744,10 @@
                                         "team_1_seed": 1,
                                         "team_2_id": 25,
                                         "team_2_seed": 2,
-                                        "team_1_wins": 0,
+                                        "team_1_wins": 1,
                                         "team_2_wins": 0,
-                                        "winner_id": null,
-                                        "is_completed": false,
+                                        "winner_id": 23,
+                                        "is_completed": true,
                                         "matches": [
                                             {
                                                 "game": 1,
@@ -4756,9 +4756,9 @@
                                                 "home_team_id": 23,
                                                 "away_team_id": 25,
                                                 "pitch": "ABH",
-                                                "played": false,
-                                                "goals_home": null,
-                                                "goals_away": null,
+                                                "played": true,
+                                                "goals_home": 2,
+                                                "goals_away": 1,
                                                 "has_shootouts": false,
                                                 "shootouts_home": null,
                                                 "shootouts_away": null
@@ -4876,7 +4876,85 @@
                             }
                         ]
                     },
-                    "final_standings": null
+                    "final_standings": [
+                        {
+                            "position": 1,
+                            "team_id": 23,
+                            "note": null,
+                            "team_obj": {
+                                "id": 23,
+                                "name": "Tiro Federal",
+                                "short_name": "TIRO",
+                                "logo": "assets\/logos\/tiro.png"
+                            }
+                        },
+                        {
+                            "position": 2,
+                            "team_id": 25,
+                            "note": null,
+                            "team_obj": {
+                                "id": 25,
+                                "name": "Universitario B",
+                                "short_name": "UNI B",
+                                "logo": "assets\/logos\/uni.png"
+                            }
+                        },
+                        {
+                            "position": 3,
+                            "team_id": 20,
+                            "note": null,
+                            "team_obj": {
+                                "id": 20,
+                                "name": "S. Sportiva B",
+                                "short_name": "SS B",
+                                "logo": "assets\/logos\/ss.png"
+                            }
+                        },
+                        {
+                            "position": 4,
+                            "team_id": 29,
+                            "note": null,
+                            "team_obj": {
+                                "id": 29,
+                                "name": "Villa Mitre",
+                                "short_name": "VM",
+                                "logo": "assets\/logos\/vm.png"
+                            }
+                        },
+                        {
+                            "position": 5,
+                            "team_id": 14,
+                            "note": null,
+                            "team_obj": {
+                                "id": 14,
+                                "name": "Palihue",
+                                "short_name": "PAL",
+                                "logo": "assets\/logos\/pal.png"
+                            }
+                        },
+                        {
+                            "position": 6,
+                            "team_id": 4,
+                            "note": null,
+                            "team_obj": {
+                                "id": 4,
+                                "name": "El Nacional B",
+                                "short_name": "CEN B",
+                                "logo": "assets\/logos\/cen.png"
+                            }
+                        },
+                        {
+                            "position": 7,
+                            "team_id": 11,
+                            "note": null,
+                            "team_obj": {
+                                "id": 11,
+                                "name": "Pacífico B",
+                                "short_name": "CAP B",
+                                "logo": "assets\/logos\/cap.png"
+                            }
+                        }
+                    ]
                 },
                 {
                     "id": 2,
