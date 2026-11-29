@@ -7,7 +7,7 @@
         "start_date": "2026-06-13",
         "end_date": "2026-12-06"
     },
-    "generated_at": "2026-11-26T22:45:50-03:00",
+    "generated_at": "2026-11-28T20:23:28-03:00",
     "fixture_file": "clausura-2026-fixture.json",
     "teams": {
         "1": {
@@ -4751,11 +4751,11 @@
                                         "matches": [
                                             {
                                                 "game": 1,
-                                                "date": "2026-12-05",
-                                                "time": "16:00",
+                                                "date": "2026-11-29",
+                                                "time": "17:00",
                                                 "home_team_id": 23,
                                                 "away_team_id": 25,
-                                                "pitch": "Monte Hermoso",
+                                                "pitch": "ABH",
                                                 "played": false,
                                                 "goals_home": null,
                                                 "goals_away": null,
@@ -11500,10 +11500,10 @@
                                         "team_1_seed": 1,
                                         "team_2_id": 33,
                                         "team_2_seed": 2,
-                                        "team_1_wins": 0,
+                                        "team_1_wins": 1,
                                         "team_2_wins": 0,
-                                        "winner_id": null,
-                                        "is_completed": false,
+                                        "winner_id": 32,
+                                        "is_completed": true,
                                         "matches": [
                                             {
                                                 "game": 1,
@@ -11512,9 +11512,9 @@
                                                 "home_team_id": 32,
                                                 "away_team_id": 33,
                                                 "pitch": "S. Sportiva",
-                                                "played": false,
-                                                "goals_home": null,
-                                                "goals_away": null,
+                                                "played": true,
+                                                "goals_home": 3,
+                                                "goals_away": 2,
                                                 "has_shootouts": false,
                                                 "shootouts_home": null,
                                                 "shootouts_away": null
@@ -11525,7 +11525,52 @@
                             }
                         ]
                     },
-                    "final_standings": null
+                    "final_standings": [
+                        {
+                            "position": 1,
+                            "team_id": 32,
+                            "note": null,
+                            "team_obj": {
+                                "id": 32,
+                                "name": "Tiro Federal",
+                                "short_name": "TIRO",
+                                "logo": "assets\/logos\/tiro.png"
+                            }
+                        },
+                        {
+                            "position": 2,
+                            "team_id": 33,
+                            "note": null,
+                            "team_obj": {
+                                "id": 33,
+                                "name": "Villa Mitre",
+                                "short_name": "VM",
+                                "logo": "assets\/logos\/vm.png"
+                            }
+                        },
+                        {
+                            "position": 3,
+                            "team_id": 43,
+                            "note": null,
+                            "team_obj": {
+                                "id": 43,
+                                "name": "S. Sportiva",
+                                "short_name": "SS",
+                                "logo": "assets\/logos\/ss.png"
+                            }
+                        },
+                        {
+                            "position": 4,
+                            "team_id": 36,
+                            "note": null,
+                            "team_obj": {
+                                "id": 36,
+                                "name": "Pacífico de Cabildo",
+                                "short_name": "PAC",
+                                "logo": "assets\/logos\/ad6508f6-a924-49b7-a78d-c5397f2850a7.jpg"
+                            }
+                        }
+                    ]
                 }
             ]
         }
