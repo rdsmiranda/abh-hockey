@@ -1,6 +1,6 @@
 {
     "championship_id": 3,
-    "generated_at": "2026-11-29T20:48:09-03:00",
+    "generated_at": "2026-12-02T20:09:34-03:00",
     "rounds": [
         {
             "id": 93,
@@ -11908,13 +11908,13 @@
             "label": "Final Extra",
             "matches": [
                 {
-                    "id": 1214,
+                    "id": 1213,
                     "zone_id": 10,
-                    "category_id": 3,
+                    "category_id": 1,
                     "date": "2026-12-05",
                     "time": "10:00",
-                    "home_team_id": 19,
-                    "away_team_id": 8,
+                    "home_team_id": 1,
+                    "away_team_id": 19,
                     "pitch": "Universitario (Agua)",
                     "played": false,
                     "goals_home": null,
@@ -11924,13 +11924,13 @@
                     "shootouts_away": null
                 },
                 {
-                    "id": 1213,
+                    "id": 1214,
                     "zone_id": 10,
-                    "category_id": 1,
+                    "category_id": 3,
                     "date": "2026-12-05",
                     "time": "12:00",
-                    "home_team_id": 1,
-                    "away_team_id": 19,
+                    "home_team_id": 19,
+                    "away_team_id": 8,
                     "pitch": "Universitario (Agua)",
                     "played": false,
                     "goals_home": null,
