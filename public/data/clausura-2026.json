@@ -7,7 +7,7 @@
         "start_date": "2026-06-13",
         "end_date": "2026-12-06"
     },
-    "generated_at": "2026-12-02T20:09:33-03:00",
+    "generated_at": "2026-12-03T17:05:23-03:00",
     "fixture_file": "clausura-2026-fixture.json",
     "teams": {
         "1": {
@@ -835,9 +835,9 @@
                                         "team_2_id": 10,
                                         "team_2_seed": 4,
                                         "team_1_wins": 0,
-                                        "team_2_wins": 0,
-                                        "winner_id": null,
-                                        "is_completed": false,
+                                        "team_2_wins": 1,
+                                        "winner_id": 10,
+                                        "is_completed": true,
                                         "matches": [
                                             {
                                                 "game": 1,
@@ -846,12 +846,12 @@
                                                 "home_team_id": 1,
                                                 "away_team_id": 10,
                                                 "pitch": "Argentino",
-                                                "played": false,
-                                                "goals_home": null,
-                                                "goals_away": null,
-                                                "has_shootouts": false,
-                                                "shootouts_home": null,
-                                                "shootouts_away": null
+                                                "played": true,
+                                                "goals_home": 1,
+                                                "goals_away": 1,
+                                                "has_shootouts": true,
+                                                "shootouts_home": 5,
+                                                "shootouts_away": 6
                                             }
                                         ]
                                     }

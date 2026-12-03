@@ -1,6 +1,6 @@
 {
     "championship_id": 3,
-    "generated_at": "2026-12-02T20:09:34-03:00",
+    "generated_at": "2026-12-03T17:05:23-03:00",
     "rounds": [
         {
             "id": 93,
@@ -11870,12 +11870,12 @@
                     "home_team_id": 1,
                     "away_team_id": 10,
                     "pitch": "Argentino",
-                    "played": false,
-                    "goals_home": null,
-                    "goals_away": null,
-                    "has_shootouts": false,
-                    "shootouts_home": null,
-                    "shootouts_away": null
+                    "played": true,
+                    "goals_home": 1,
+                    "goals_away": 1,
+                    "has_shootouts": true,
+                    "shootouts_home": 5,
+                    "shootouts_away": 6
                 }
             ]
         },
