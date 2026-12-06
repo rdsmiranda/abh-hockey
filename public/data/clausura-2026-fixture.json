@@ -1,6 +1,6 @@
 {
     "championship_id": 3,
-    "generated_at": "2026-12-03T17:05:23-03:00",
+    "generated_at": "2026-12-06T09:12:57-03:00",
     "rounds": [
         {
             "id": 93,
@@ -11894,7 +11894,7 @@
                     "away_team_id": 33,
                     "pitch": "S. Sportiva",
                     "played": true,
-                    "goals_home": 3,
+                    "goals_home": 0,
                     "goals_away": 2,
                     "has_shootouts": false,
                     "shootouts_home": null,
@@ -11916,12 +11916,12 @@
                     "home_team_id": 1,
                     "away_team_id": 19,
                     "pitch": "Universitario (Agua)",
-                    "played": false,
-                    "goals_home": null,
-                    "goals_away": null,
-                    "has_shootouts": false,
-                    "shootouts_home": null,
-                    "shootouts_away": null
+                    "played": true,
+                    "goals_home": 3,
+                    "goals_away": 3,
+                    "has_shootouts": true,
+                    "shootouts_home": 4,
+                    "shootouts_away": 1
                 },
                 {
                     "id": 1214,
@@ -11932,9 +11932,9 @@
                     "home_team_id": 19,
                     "away_team_id": 8,
                     "pitch": "Universitario (Agua)",
-                    "played": false,
-                    "goals_home": null,
-                    "goals_away": null,
+                    "played": true,
+                    "goals_home": 0,
+                    "goals_away": 4,
                     "has_shootouts": false,
                     "shootouts_home": null,
                     "shootouts_away": null
@@ -11948,9 +11948,9 @@
                     "home_team_id": 24,
                     "away_team_id": 8,
                     "pitch": "Monte Hermoso",
-                    "played": false,
-                    "goals_home": null,
-                    "goals_away": null,
+                    "played": true,
+                    "goals_home": 4,
+                    "goals_away": 3,
                     "has_shootouts": false,
                     "shootouts_home": null,
                     "shootouts_away": null

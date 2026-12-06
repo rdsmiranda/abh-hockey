@@ -7,7 +7,7 @@
         "start_date": "2026-06-13",
         "end_date": "2026-12-06"
     },
-    "generated_at": "2026-12-03T17:05:23-03:00",
+    "generated_at": "2026-12-06T09:12:57-03:00",
     "fixture_file": "clausura-2026-fixture.json",
     "teams": {
         "1": {
@@ -871,10 +871,10 @@
                                         "team_1_seed": 1,
                                         "team_2_id": 8,
                                         "team_2_seed": 2,
-                                        "team_1_wins": 0,
+                                        "team_1_wins": 1,
                                         "team_2_wins": 0,
-                                        "winner_id": null,
-                                        "is_completed": false,
+                                        "winner_id": 24,
+                                        "is_completed": true,
                                         "matches": [
                                             {
                                                 "game": 1,
@@ -883,9 +883,9 @@
                                                 "home_team_id": 24,
                                                 "away_team_id": 8,
                                                 "pitch": "Monte Hermoso",
-                                                "played": false,
-                                                "goals_home": null,
-                                                "goals_away": null,
+                                                "played": true,
+                                                "goals_home": 4,
+                                                "goals_away": 3,
                                                 "has_shootouts": false,
                                                 "shootouts_home": null,
                                                 "shootouts_away": null
@@ -1003,7 +1003,85 @@
                             }
                         ]
                     },
-                    "final_standings": null
+                    "final_standings": [
+                        {
+                            "position": 1,
+                            "team_id": 24,
+                            "note": null,
+                            "team_obj": {
+                                "id": 24,
+                                "name": "Universitario A",
+                                "short_name": "UNI A",
+                                "logo": "assets\/logos\/uni.png"
+                            }
+                        },
+                        {
+                            "position": 2,
+                            "team_id": 8,
+                            "note": null,
+                            "team_obj": {
+                                "id": 8,
+                                "name": "Monte Hermoso",
+                                "short_name": "CAMH",
+                                "logo": "assets\/logos\/camh.png"
+                            }
+                        },
+                        {
+                            "position": 3,
+                            "team_id": 10,
+                            "note": null,
+                            "team_obj": {
+                                "id": 10,
+                                "name": "Pacífico A",
+                                "short_name": "CAP A",
+                                "logo": "assets\/logos\/cap.png"
+                            }
+                        },
+                        {
+                            "position": 4,
+                            "team_id": 1,
+                            "note": null,
+                            "team_obj": {
+                                "id": 1,
+                                "name": "Argentino A",
+                                "short_name": "ARG A",
+                                "logo": "assets\/logos\/arg.png"
+                            }
+                        },
+                        {
+                            "position": 5,
+                            "team_id": 3,
+                            "note": null,
+                            "team_obj": {
+                                "id": 3,
+                                "name": "El Nacional A",
+                                "short_name": "CEN A",
+                                "logo": "assets\/logos\/cen.png"
+                            }
+                        },
+                        {
+                            "position": 6,
+                            "team_id": 19,
+                            "note": null,
+                            "team_obj": {
+                                "id": 19,
+                                "name": "S. Sportiva A",
+                                "short_name": "SS A",
+                                "logo": "assets\/logos\/ss.png"
+                            }
+                        },
+                        {
+                            "position": 7,
+                            "team_id": 7,
+                            "note": null,
+                            "team_obj": {
+                                "id": 7,
+                                "name": "Independiente",
+                                "short_name": "CAI",
+                                "logo": "assets\/logos\/cai.png"
+                            }
+                        }
+                    ]
                 },
                 {
                     "id": 3,
@@ -1622,9 +1700,9 @@
                                         "team_2_id": 8,
                                         "team_2_seed": 2,
                                         "team_1_wins": 0,
-                                        "team_2_wins": 0,
-                                        "winner_id": null,
-                                        "is_completed": false,
+                                        "team_2_wins": 1,
+                                        "winner_id": 8,
+                                        "is_completed": true,
                                         "matches": [
                                             {
                                                 "game": 1,
@@ -1633,9 +1711,9 @@
                                                 "home_team_id": 19,
                                                 "away_team_id": 8,
                                                 "pitch": "Universitario (Agua)",
-                                                "played": false,
-                                                "goals_home": null,
-                                                "goals_away": null,
+                                                "played": true,
+                                                "goals_home": 0,
+                                                "goals_away": 4,
                                                 "has_shootouts": false,
                                                 "shootouts_home": null,
                                                 "shootouts_away": null
@@ -1753,7 +1831,85 @@
                             }
                         ]
                     },
-                    "final_standings": null
+                    "final_standings": [
+                        {
+                            "position": 1,
+                            "team_id": 8,
+                            "note": null,
+                            "team_obj": {
+                                "id": 8,
+                                "name": "Monte Hermoso",
+                                "short_name": "CAMH",
+                                "logo": "assets\/logos\/camh.png"
+                            }
+                        },
+                        {
+                            "position": 2,
+                            "team_id": 19,
+                            "note": null,
+                            "team_obj": {
+                                "id": 19,
+                                "name": "S. Sportiva A",
+                                "short_name": "SS A",
+                                "logo": "assets\/logos\/ss.png"
+                            }
+                        },
+                        {
+                            "position": 3,
+                            "team_id": 1,
+                            "note": null,
+                            "team_obj": {
+                                "id": 1,
+                                "name": "Argentino A",
+                                "short_name": "ARG A",
+                                "logo": "assets\/logos\/arg.png"
+                            }
+                        },
+                        {
+                            "position": 4,
+                            "team_id": 24,
+                            "note": null,
+                            "team_obj": {
+                                "id": 24,
+                                "name": "Universitario A",
+                                "short_name": "UNI A",
+                                "logo": "assets\/logos\/uni.png"
+                            }
+                        },
+                        {
+                            "position": 5,
+                            "team_id": 3,
+                            "note": null,
+                            "team_obj": {
+                                "id": 3,
+                                "name": "El Nacional A",
+                                "short_name": "CEN A",
+                                "logo": "assets\/logos\/cen.png"
+                            }
+                        },
+                        {
+                            "position": 6,
+                            "team_id": 10,
+                            "note": null,
+                            "team_obj": {
+                                "id": 10,
+                                "name": "Pacífico A",
+                                "short_name": "CAP A",
+                                "logo": "assets\/logos\/cap.png"
+                            }
+                        },
+                        {
+                            "position": 7,
+                            "team_id": 7,
+                            "note": null,
+                            "team_obj": {
+                                "id": 7,
+                                "name": "Independiente",
+                                "short_name": "CAI",
+                                "logo": "assets\/logos\/cai.png"
+                            }
+                        }
+                    ]
                 },
                 {
                     "id": 2,
@@ -3152,10 +3308,10 @@
                                         "team_1_seed": 1,
                                         "team_2_id": 19,
                                         "team_2_seed": 2,
-                                        "team_1_wins": 0,
+                                        "team_1_wins": 1,
                                         "team_2_wins": 0,
-                                        "winner_id": null,
-                                        "is_completed": false,
+                                        "winner_id": 1,
+                                        "is_completed": true,
                                         "matches": [
                                             {
                                                 "game": 1,
@@ -3164,12 +3320,12 @@
                                                 "home_team_id": 1,
                                                 "away_team_id": 19,
                                                 "pitch": "Universitario (Agua)",
-                                                "played": false,
-                                                "goals_home": null,
-                                                "goals_away": null,
-                                                "has_shootouts": false,
-                                                "shootouts_home": null,
-                                                "shootouts_away": null
+                                                "played": true,
+                                                "goals_home": 3,
+                                                "goals_away": 3,
+                                                "has_shootouts": true,
+                                                "shootouts_home": 4,
+                                                "shootouts_away": 1
                                             }
                                         ]
                                     }
@@ -3284,7 +3440,85 @@
                             }
                         ]
                     },
-                    "final_standings": null
+                    "final_standings": [
+                        {
+                            "position": 1,
+                            "team_id": 1,
+                            "note": null,
+                            "team_obj": {
+                                "id": 1,
+                                "name": "Argentino A",
+                                "short_name": "ARG A",
+                                "logo": "assets\/logos\/arg.png"
+                            }
+                        },
+                        {
+                            "position": 2,
+                            "team_id": 19,
+                            "note": null,
+                            "team_obj": {
+                                "id": 19,
+                                "name": "S. Sportiva A",
+                                "short_name": "SS A",
+                                "logo": "assets\/logos\/ss.png"
+                            }
+                        },
+                        {
+                            "position": 3,
+                            "team_id": 8,
+                            "note": null,
+                            "team_obj": {
+                                "id": 8,
+                                "name": "Monte Hermoso",
+                                "short_name": "CAMH",
+                                "logo": "assets\/logos\/camh.png"
+                            }
+                        },
+                        {
+                            "position": 4,
+                            "team_id": 24,
+                            "note": null,
+                            "team_obj": {
+                                "id": 24,
+                                "name": "Universitario A",
+                                "short_name": "UNI A",
+                                "logo": "assets\/logos\/uni.png"
+                            }
+                        },
+                        {
+                            "position": 5,
+                            "team_id": 3,
+                            "note": null,
+                            "team_obj": {
+                                "id": 3,
+                                "name": "El Nacional A",
+                                "short_name": "CEN A",
+                                "logo": "assets\/logos\/cen.png"
+                            }
+                        },
+                        {
+                            "position": 6,
+                            "team_id": 7,
+                            "note": null,
+                            "team_obj": {
+                                "id": 7,
+                                "name": "Independiente",
+                                "short_name": "CAI",
+                                "logo": "assets\/logos\/cai.png"
+                            }
+                        },
+                        {
+                            "position": 7,
+                            "team_id": 10,
+                            "note": null,
+                            "team_obj": {
+                                "id": 10,
+                                "name": "Pacífico A",
+                                "short_name": "CAP A",
+                                "logo": "assets\/logos\/cap.png"
+                            }
+                        }
+                    ]
                 }
             ]
         },
@@ -11578,9 +11812,9 @@
                                         "team_1_seed": 1,
                                         "team_2_id": 33,
                                         "team_2_seed": 2,
-                                        "team_1_wins": 1,
-                                        "team_2_wins": 0,
-                                        "winner_id": 32,
+                                        "team_1_wins": 0,
+                                        "team_2_wins": 1,
+                                        "winner_id": 33,
                                         "is_completed": true,
                                         "matches": [
                                             {
@@ -11591,7 +11825,7 @@
                                                 "away_team_id": 33,
                                                 "pitch": "S. Sportiva",
                                                 "played": true,
-                                                "goals_home": 3,
+                                                "goals_home": 0,
                                                 "goals_away": 2,
                                                 "has_shootouts": false,
                                                 "shootouts_home": null,
@@ -11606,17 +11840,6 @@
                     "final_standings": [
                         {
                             "position": 1,
-                            "team_id": 32,
-                            "note": null,
-                            "team_obj": {
-                                "id": 32,
-                                "name": "Tiro Federal",
-                                "short_name": "TIRO",
-                                "logo": "assets\/logos\/tiro.png"
-                            }
-                        },
-                        {
-                            "position": 2,
                             "team_id": 33,
                             "note": null,
                             "team_obj": {
@@ -11624,6 +11847,17 @@
                                 "name": "Villa Mitre",
                                 "short_name": "VM",
                                 "logo": "assets\/logos\/vm.png"
+                            }
+                        },
+                        {
+                            "position": 2,
+                            "team_id": 32,
+                            "note": null,
+                            "team_obj": {
+                                "id": 32,
+                                "name": "Tiro Federal",
+                                "short_name": "TIRO",
+                                "logo": "assets\/logos\/tiro.png"
                             }
                         },
                         {
